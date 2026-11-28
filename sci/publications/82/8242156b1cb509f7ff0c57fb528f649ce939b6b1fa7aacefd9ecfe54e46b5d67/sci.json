@@ -1,0 +1,5 @@
+{
+  "title": "SciScape publishing test: exact counts for eight fair coin flips",
+  "abstract": "This workflow test contains a reproducible probability example. Exact enumeration of all 256 equally likely sequences of eight fair, independent coin flips agrees with the binomial formula for every head count. Exactly four heads occurs in 70 of 256 sequences. The bundle includes a standard-library Python script and expected output.",
+  "keywords": ["publishing test", "reproducibility", "exact enumeration", "binomial distribution"]
+}
